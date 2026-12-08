@@ -1,0 +1,170 @@
+{
+  "checkedAt": "2026-12-08",
+  "companies": [
+    {
+      "name": "KLA Corporation",
+      "search": "KLA",
+      "industry": "Semiconductor Technology",
+      "location": "Pallavaram Radial Road, Chennai (reported land purchase)",
+      "expansion": "R&D and innovation campus",
+      "status": "MoU signed · Campus planned",
+      "figure": "Up to 4,000",
+      "label": "Expected job creation",
+      "timeline": "Over 10 years",
+      "date": "13 Feb 2026",
+      "description": "KLA develops inspection and process-control technologies for semiconductor manufacturing. Its planned Chennai campus will expand advanced research, software and engineering capabilities.",
+      "website": "https://www.kla.com/",
+      "careers": "https://ask.kla-tencor.com/careers/locations/india",
+      "careerNote": "Official India careers",
+      "source": "https://www.newindianexpress.com/states/tamil-nadu/2026/Feb/14/tn-inks-rs-3600-crore-pact-with-us-chip-giant-for-rd-campus",
+      "sourceName": "The New Indian Express",
+      "note": "A separate land purchase was reported on Pallavaram Radial Road; the connection to the planned campus is not independently confirmed.",
+      "extra": [
+        [
+          "Land purchase report",
+          "https://www.hindustantimes.com/real-estate/klatencor-acquires-12-acre-land-parcel-in-chennai-for-1-020-crore-101791989551185.html"
+        ]
+      ]
+    },
+    {
+      "name": "Nordex",
+      "industry": "Renewable Energy · Wind Technology",
+      "location": "Sholinganallur, Chennai (existing office)",
+      "expansion": "R&D centre",
+      "status": "MoU signed · Centre planned",
+      "figure": "1,000",
+      "label": "Expected job creation",
+      "timeline": "Timeline not disclosed in report",
+      "date": "30 Jul 2026",
+      "description": "Nordex develops wind turbine technology. Its planned Chennai research centre is expected to expand engineering and renewable-energy capabilities.",
+      "website": "https://www.nordex-online.com/",
+      "careers": "https://jobs.nordex-online.com/",
+      "careerNote": "Official global careers",
+      "source": "https://www.business-standard.com/india-news/chubb-nordex-gcc-rd-centres-chennai-tamil-nadu-investments-126073000468_1.html",
+      "sourceName": "Business Standard",
+      "note": "New R&D centre address not confirmed; Sholinganallur is an existing office.",
+      "extra": [
+        [
+          "Existing office reference",
+          "https://globallei.in/lei/335800RFBSB8UC4Q1521/nordex-india-manufacturing-private-limited"
+        ]
+      ]
+    },
+    {
+      "name": "Starbucks",
+      "industry": "Retail · Global Technology",
+      "location": "Chennai, India (office address pending)",
+      "expansion": "Global technology hub",
+      "status": "Company-announced · Planned",
+      "figure": "About 800",
+      "label": "Planned technology hires",
+      "timeline": "Recruiting expected Q1 (FY27 announcement)",
+      "date": "21 Sep 2026",
+      "description": "Starbucks plans a Chennai technology hub to support its global business and bring more technology work in-house.",
+      "website": "https://www.starbucks.com/",
+      "careers": "https://careers.starbucks.com/discover-opportunities/technology/",
+      "careerNote": "Official technology careers · Chennai-specific portal not confirmed",
+      "source": "https://about.starbucks.com/press/2026/starbucks-technology-to-open-new-hub-in-chennai-india/",
+      "sourceName": "Starbucks official announcement",
+      "note": "The 800 figure comes from the state government as reported by Reuters; the company announcement does not specify that number.",
+      "extra": [
+        [
+          "Hiring target report",
+          "https://www.reuters.com/business/retail-consumer/us-coffee-chain-starbucks-plans-tech-centre-in-india-source-says-2026-09-21/"
+        ]
+      ]
+    },
+    {
+      "name": "U.S. Bancorp",
+      "search": "U.S. Bank",
+      "industry": "Banking · Financial Technology",
+      "location": "Embassy Splendid TechZone, Chennai (reported / proposed)",
+      "expansion": "Global Capability Centre",
+      "status": "Media-reported plans",
+      "figure": "About 500",
+      "label": "Reported hiring plan",
+      "timeline": "Over the next year, reported 3 Dec 2026",
+      "date": "17 Mar 2026 · Hiring update 3 Dec 2026",
+      "description": "U.S. Bancorp provides banking, payments and financial services. Its reported Chennai facility could support technology and financial operations.",
+      "website": "https://www.usbank.com/",
+      "careers": "https://careers.usbank.com/global/en",
+      "careerNote": "Official global careers · Chennai-specific portal not confirmed",
+      "source": "https://economictimes.indiatimes.com/news/company/corporate-trends/us-financial-firms-to-hire-2700-in-india-as-global-operations-shift-to-cheaper-hubs/articleshow/136397746.cms",
+      "sourceName": "Economic Times / Bloomberg",
+      "note": "Hiring estimate is attributed to people familiar with the plans. Final lease and operational status not independently confirmed.",
+      "extra": [
+        [
+          "Reported office lease",
+          "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/us-bancorp-in-talks-to-lease-650000-sq-ft-in-chennai-for-gcc/articleshow/129623647.cms"
+        ]
+      ]
+    },
+    {
+      "name": "Walgreens",
+      "industry": "Healthcare · Retail Technology",
+      "location": "DLF Downtown, Taramani, Chennai",
+      "expansion": "Global Capability Centre",
+      "status": "Office launched · Reported 27 Oct 2026",
+      "figure": "250+",
+      "label": "Expected job creation",
+      "timeline": "First year",
+      "date": "18 Sep 2026",
+      "description": "Walgreens operates pharmacy and healthcare retail services. Its Chennai capability centre focuses on technology and business services.",
+      "website": "https://www.walgreens.com/",
+      "careers": "https://www.walgreensjobs.in/",
+      "careerNote": "Official India careers",
+      "source": "https://theprint.in/india/walgreens-to-set-up-gcc-in-chennai-cm-vijay-reviews-overseas-investments/3046404/",
+      "sourceName": "PTI / ThePrint",
+      "note": "India careers site confirms the Chennai office; the October inauguration was reported by SSF Global.",
+      "extra": [
+        [
+          "Inauguration report",
+          "https://ssfglobal.in/industry_action/modernizing-pharmacy-infrastructure-us-healthcare-walgreens-inaugurates-first-india-gcc-in-chennai/"
+        ]
+      ]
+    },
+    {
+      "name": "Chubb",
+      "industry": "Insurance · Financial Technology",
+      "location": "Chennai, India (exact address pending)",
+      "expansion": "Global Capability Centre",
+      "status": "MoU signed · Centre planned",
+      "figure": "220",
+      "label": "Expected job creation",
+      "timeline": "Timeline not disclosed in report",
+      "date": "30 Jul 2026",
+      "description": "Chubb is a global insurance business with engineering and digital operations in India. Its announced Chennai centre adds another potential technology hub.",
+      "website": "https://www.chubb.com/",
+      "careers": "https://about.chubb.com/careers/engineering-centers/india-engineering-center.html",
+      "careerNote": "Official India engineering careers",
+      "source": "https://www.business-standard.com/india-news/chubb-nordex-gcc-rd-centres-chennai-tamil-nadu-investments-126073000468_1.html",
+      "sourceName": "Business Standard",
+      "note": "Exact Chennai office and opening date not independently confirmed.",
+      "extra": []
+    },
+    {
+      "name": "FedEx",
+      "industry": "Logistics · Data · Artificial Intelligence",
+      "location": "Taramani, Chennai (listed job location)",
+      "expansion": "Data and AI Global Capability Centre",
+      "status": "New office inauguration reported",
+      "figure": "Not disclosed",
+      "label": "Hiring target",
+      "timeline": "No public target found",
+      "date": "1 Dec 2026 (report date)",
+      "description": "FedEx is expanding its data, artificial intelligence and digital engineering capabilities in Chennai to support its global logistics operations.",
+      "website": "https://www.fedex.com/",
+      "careers": "https://careers.fedex.com/jobs?location_name=Chennai&location_type=1",
+      "careerNote": "Official Chennai job search · Check location of each role",
+      "source": "https://www.konsulteer.com/article/fedex-inaugurates-new-data-and-ai-global-capability-centre-in-chennai",
+      "sourceName": "Konsulteer",
+      "note": "Taramani appears in official job listings; the precise new GCC address is not confirmed. Recent inauguration is supported by reporting, not an independently retrieved original company post.",
+      "extra": [
+        [
+          "Expansion report",
+          "https://www.martechai.com/gcc-news/fedex-expands-ai-push-with-new-global-capability-centre-office-in-chennai-3964.html"
+        ]
+      ]
+    }
+  ]
+}
