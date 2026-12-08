@@ -1,0 +1,5 @@
+# Upcoming Bulk Hiring in Chennai
+
+Independent company expansion directory by productwithsasi. Research checked 8 December 2026. Static HTML, no backend or external requests on load. Deploy repository root (Vercel Other preset, no build command). Data and evidence are stored in companies.json; index.html is the static published snapshot generated from those records. When updating data, update the matching HTML cards too. Update absolute Open Graph URLs if using a host other than GitHub Pages.
+
+Figures are projected, not current vacancies. KLA campus parcel relationship, Nordex new R&D address, Starbucks and Chubb exact addresses, U.S. Bancorp final lease and FedEx new office address remain unconfirmed. KLA main domain blocked automated retrieval; official India career page used instead. Walgreens India recruitment portal and office address confirmed. Starbucks links to technology careers; no dedicated Chennai portal confirmed. FedEx target not disclosed; original recent corporate post was not recovered. LinkedIn redirects/results require manual verification. No company logos or combined job count.
